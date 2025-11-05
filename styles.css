@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #222;
+}
+
+header {
+  background-color: #297b9b; /* xanh dương đậm */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 100px;
+}
+
+nav {
+  background-color: #0066cc;
+}
+
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu li a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.menu li a:hover {
+  background-color: #003d80;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #0066cc;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  padding: 0;
+  min-width: 160px;
+}
+
+.submenu li a {
+  padding: 10px;
+}
+
+.menu li:hover .submenu {
+  display: block;
+}
+
+main {
+  padding: 20px;
+}
+
+.news {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  width: 30%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.contact-form {
+  width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #004a99;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #004a99;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
